@@ -236,3 +236,11 @@ A typcial resposne in Cinebench 20 (using an MSI TRX40 Creator with 3970X CPU) g
 - [CorpNewt](https://github.com/corpnewt) for many things such as GenSMBIOS and ProperTree editor
 - [trulyspinach](https://github.com/trulyspinach/SMCAMDProcessor) for CPU Temp/Freq monitoring
 - [vit9696](https://github.com/vit9696) for OpenCore and many of the kexts we use
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
