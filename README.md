@@ -1,4 +1,8 @@
 # OpenCore EFI for TRX40 Threadripper - AMD Hackintosh Bare Metal
+<!-- ressl-badges -->
+[![License: BSD-2-Clause](https://img.shields.io/badge/License-BSD--2--Clause-blue.svg)](LICENSE)
+![ASL](https://img.shields.io/badge/ASL-555555)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 ![Test Image 16](Images/AboutMac.jpg)
 
